@@ -1,3 +1,5 @@
+<img src="https://github.com/The-Best-Codes/best-holiday/raw/main/.image/Best-Holiday-Logo.png?raw=true" alt="logo" for="cover" />
+
 # Welcome to the best-holiday wiki
 
 This wiki provides comprehensive documentation for the best-holiday package, a JavaScript library for working with holidays.
