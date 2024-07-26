@@ -16,6 +16,7 @@ The list of holidays can be found in [src/index.ts](https://github.com/The-Best-
 Installing Best-Holiday is simple.
 
 **npm**
+
 In your project directory, run:
 
 ```bash
@@ -23,6 +24,7 @@ npm install best-holiday
 ```
 
 **yarn**
+
 In your project directory, run:
 
 ```bash
