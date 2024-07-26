@@ -6,9 +6,10 @@ This wiki provides comprehensive documentation for the best-holiday package, a J
 
 1. [Getting started](Getting-started)
 2. Usage
-   - [getHolidaysForDay](Usage:-getHolidaysForDay)
-   - [getHolidaysInRange](Usage:-getHolidaysInRange)
-   - [searchHolidays](Usage:-searchHolidays)
-   - [getEasterRelatedHoliday](Usage:-getEasterRelatedHoliday)
-   - [addHoliday](Usage:-addHoliday)
-   - [removeHoliday](Usage:-removeHoliday)
+   - [getHolidaysForDay](https://github.com/The-Best-Codes/best-holiday/wiki/Usage:-getHolidaysForDay)
+   - [getHolidaysInRange](https://github.com/The-Best-Codes/best-holiday/wiki/Usage:-getHolidaysInRange)
+   - [searchHolidays](https://github.com/The-Best-Codes/best-holiday/wiki/Usage:-searchHolidays)
+   - [getEasterRelatedHoliday](https://github.com/The-Best-Codes/best-holiday/wiki/Usage:-getEasterRelatedHoliday)
+   - [addHoliday](https://github.com/The-Best-Codes/best-holiday/wiki/Usage:-addHoliday)
+   - [removeHoliday](https://github.com/The-Best-Codes/best-holiday/wiki/Usage:-removeHoliday)
+3. [License](https://github.com/The-Best-Codes/best-holiday/wiki/License)
